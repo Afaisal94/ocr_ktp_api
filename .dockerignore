@@ -1,0 +1,36 @@
+# Git
+.git
+.gitignore
+
+# IDE
+.idea/
+.vscode/
+
+# Virtual Environment
+.venv/
+venv/
+
+# Docker
+docker-compose*.yml
+Dockerfile
+
+# Documentation
+README.md
+*.md
+
+# Model cache (will be downloaded at runtime)
+model_cache/
+
+# Uploads
+uploads/
+
+# Logs
+logs/
+
+# Environment
+.env
+.env.example
+
+# Python cache
+__pycache__/
+*.py[cod]
